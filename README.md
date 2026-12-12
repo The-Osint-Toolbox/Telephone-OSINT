@@ -63,4 +63,6 @@
    <p>Reverse Phone Lookup.</p>
   <li><a href="https://www.truecaller.com/">Truecaller</a></li> 
    <p>Caller ID and Spam Blocking App.</p> 
+ <li><a href="https://usersearch.com/">UserSearch</a></li>
+  <p>Phone-number research using integrated premium OSINT data from multiple providers. Full access requires an account and premium data is paid.</p>
  </ul>
