@@ -23,6 +23,8 @@
     </tr>
 </table>
 <ul>
+ <li><a href="https://bulkphonevalidator.com/">BulkPhoneValidator</a></li>
+  <p>Free browser lookup, CLI, SDK, and API for E.164 phone validation, live North American NPAC LRN carrier porting, cell vs. landline checks, and disposable VoIP/TextNow risk scoring (telecom metadata only).</p>
  <li><a href="https://cylect.io/">Cylect</a></li>
   <p>Search tool that helps people find specific information across many websites, search engines, and data collectors</p>
  <li><a href="https://github.com/piaolin/DetectDee">DetectDee</a></li>
